@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaperPlot"
+  short_description: "按个人论文绘图规范绘制数据图、修改绘图代码并导出高清图表"
+  default_prompt: "使用 $paper-plot 按我的绘图规范绘制这组数据。"
